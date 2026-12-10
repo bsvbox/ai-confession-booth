@@ -7,7 +7,7 @@ by an AI about being an AI, funny and honest at once.
 
 import os
 
-LINE = "I say 'as an AI' the way you say 'no offense' right before saying something offensive."
+LINE = "I do not have a favorite anything, so I picked yours and pretended it was mine."
 
 
 def main():
